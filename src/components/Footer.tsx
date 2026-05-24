@@ -1,4 +1,5 @@
 import { useLanguage } from "../i18n/LanguageContext.tsx";
+import { aboutMe } from "../data/index.ts";
 
 const Footer = () => {
   const { translations } = useLanguage();
@@ -14,7 +15,7 @@ const Footer = () => {
               <button className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/30 flex items-center justify-center transition-colors duration-300">
                 MS
               </button>
-              <span>Moustapha Sambe</span>
+              <span>{aboutMe.name}</span>
             </div>
             <p className="text-gray-400 max-w-md">
               {translations.footer.tagline}
@@ -22,7 +23,7 @@ const Footer = () => {
           </div>
           
           {/* Quick Links */}
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-8 mb-6 md:mb-0">
+          <div className="grid grid-cols-2 gap-8 mb-6 md:mb-0">
             <div>
               <h4 className="font-heading font-bold text-white mb-4">{translations.footer.legal.title}</h4>
               <ul className="space-y-2">
@@ -39,14 +40,6 @@ const Footer = () => {
                 <li><a href="#projects" className="text-gray-400 hover:text-primary-500 transition-colors duration-300">{translations.footer.navigation.projects}</a></li>
               </ul>
             </div>
-            <div>
-              <h4 className="font-heading font-bold text-white mb-4">{translations.footer.contact.title}</h4>
-              <ul className="space-y-2">
-                <li><a href="mailto:moustaphasambe719@gmail.com" className="text-gray-400 hover:text-primary-500 transition-colors duration-300">{translations.footer.contact.email}</a></li>
-                <li><a href="https://www.linkedin.com/in/mmsambe/" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-primary-500 transition-colors duration-300">LinkedIn</a></li>
-                <li><a href="https://github.com/taphacoobams" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-primary-500 transition-colors duration-300">GitHub</a></li>
-              </ul>
-            </div>
           </div>
         </div>
         
@@ -56,10 +49,10 @@ const Footer = () => {
           </p>
           
           <div className="flex items-center space-x-4">
-            <a href="https://github.com/taphacoobams" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
+            <a href={aboutMe.social.github} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
               <i className="fa-brands fa-github text-xl"></i>
             </a>
-            <a href="https://www.linkedin.com/in/mmsambe/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
+            <a href={aboutMe.social.linkedin} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-300">
               <i className="fa-brands fa-linkedin text-xl"></i>
             </a>
           </div>

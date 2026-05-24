@@ -3,6 +3,7 @@ import { motion, useInView } from "framer-motion";
 import { apiRequest } from "../lib/queryClient.ts";
 import { useToast } from "../hooks/use-toast.ts";
 import { useLanguage } from "../i18n/LanguageContext.tsx";
+import { aboutMe } from "../data/index.ts";
 
 const ContactSection = () => {
   const sectionRef = useRef<HTMLElement>(null);
@@ -81,7 +82,7 @@ const ContactSection = () => {
 
     try {
       // Utiliser l'endpoint du serveur Express
-      await apiRequest("POST", "http://localhost:5000/api/send-email", formData);
+      await apiRequest("POST", "http://localhost:5000/api/contact", formData);
       toast({
         title: translations.contact.toast.success.title,
         description: translations.contact.toast.success.description,
@@ -152,7 +153,7 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <h4 className="text-lg font-semibold mb-1">{translations.contact.info.location.title}</h4>
-                    <p className="opacity-90">{translations.contact.info.location.value}</p>
+                    <p className="opacity-90">{aboutMe.location}</p>
                   </div>
                 </div>
                 
@@ -162,8 +163,8 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <h4 className="text-lg font-semibold mb-1">{translations.contact.info.email.title}</h4>
-                    <a href="mailto:moustaphasambe719@gmail.com" className="opacity-90 hover:opacity-100 hover:underline transition-all duration-300">
-                      moustaphasambe719@gmail.com
+                    <a href={`mailto:${aboutMe.email}`} className="opacity-90 hover:opacity-100 hover:underline transition-all duration-300">
+                      {aboutMe.email}
                     </a>
                   </div>
                 </div>
@@ -174,8 +175,8 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <h4 className="text-lg font-semibold mb-1">{translations.contact.info.phone.title}</h4>
-                    <a href="tel:+33753848157" className="opacity-90 hover:opacity-100 hover:underline transition-all duration-300">
-                      +33 7 53 84 81 57
+                    <a href={`tel:${aboutMe.phone.replace(/\s/g, "")}`} className="opacity-90 hover:opacity-100 hover:underline transition-all duration-300">
+                      {aboutMe.phone}
                     </a>
                   </div>
                 </div>
@@ -185,10 +186,10 @@ const ContactSection = () => {
               <div className="mt-12">
                 <h4 className="text-lg font-semibold mb-4">{translations.contact.info.social.title}</h4>
                 <div className="flex gap-4">
-                  <a href="https://github.com/taphacoobams" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/30 flex items-center justify-center transition-colors duration-300">
+                  <a href={aboutMe.social.github} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/30 flex items-center justify-center transition-colors duration-300">
                     <i className="fa-brands fa-github"></i>
                   </a>
-                  <a href="https://www.linkedin.com/in/mmsambe/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/30 flex items-center justify-center transition-colors duration-300">
+                  <a href={aboutMe.social.linkedin} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/30 flex items-center justify-center transition-colors duration-300">
                     <i className="fa-brands fa-linkedin-in"></i>
                   </a>
                 </div>
@@ -197,7 +198,7 @@ const ContactSection = () => {
             
             {/* Contact Form */}
             <motion.div 
-              className="lg:w-3/5 bg-white dark:bg-dark-700 p-8 lg:p-12"
+              className="lg:w-3/5 bg-orange-50 dark:bg-orange-900/20 p-8 lg:p-12"
               variants={rightVariants}
             >
               <h3 className="text-2xl font-heading font-bold text-dark-900 dark:text-white mb-6">{translations.contact.form.title}</h3>

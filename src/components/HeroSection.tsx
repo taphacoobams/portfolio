@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { useLanguage } from "../i18n/LanguageContext.tsx";
+import { aboutMe } from "../data/index.ts";
 
 const HeroSection = () => {
   const { translations } = useLanguage();
@@ -61,7 +62,7 @@ const HeroSection = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              Moustapha Sambe
+              {aboutMe.name}
             </motion.h1>
             
             {/* Animated Tagline */}
@@ -118,16 +119,16 @@ const HeroSection = () => {
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 1 }}
             >
-              <a href="https://github.com/taphacoobams" target="_blank" rel="noopener noreferrer" className="text-dark-700 dark:text-dark-100 hover:text-primary-600 dark:hover:text-primary-500 transition-colors duration-300">
+              <a href={aboutMe.social.github} target="_blank" rel="noopener noreferrer" className="text-dark-700 dark:text-dark-100 hover:text-primary-600 dark:hover:text-primary-500 transition-colors duration-300">
                 <i className="fa-brands fa-github text-2xl"></i>
               </a>
-              <a href="https://www.linkedin.com/in/mmsambe/" target="_blank" rel="noopener noreferrer" className="text-dark-700 dark:text-dark-100 hover:text-primary-600 dark:hover:text-primary-500 transition-colors duration-300">
+              <a href={aboutMe.social.linkedin} target="_blank" rel="noopener noreferrer" className="text-dark-700 dark:text-dark-100 hover:text-primary-600 dark:hover:text-primary-500 transition-colors duration-300">
                 <i className="fa-brands fa-linkedin text-2xl"></i>
               </a>
-              <a href="mailto:moustaphasambe719@gmail.com" className="text-dark-700 dark:text-dark-100 hover:text-primary-600 dark:hover:text-primary-500 transition-colors duration-300">
+              <a href={`mailto:${aboutMe.email}`} className="text-dark-700 dark:text-dark-100 hover:text-primary-600 dark:hover:text-primary-500 transition-colors duration-300">
                 <i className="fa-solid fa-envelope text-2xl"></i>
               </a>
-              <a href="tel:+33753848157" className="text-dark-700 dark:text-dark-100 hover:text-primary-600 dark:hover:text-primary-500 transition-colors duration-300">
+              <a href={`tel:${aboutMe.phone.replace(/\s/g, "")}`} className="text-dark-700 dark:text-dark-100 hover:text-primary-600 dark:hover:text-primary-500 transition-colors duration-300">
                 <i className="fa-solid fa-phone text-2xl"></i>
               </a>
             </motion.div>

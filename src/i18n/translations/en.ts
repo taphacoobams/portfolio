@@ -71,12 +71,15 @@ export const en = {
   },
   hero: {
     greeting: "Hi, I'm",
-    role: "Full Stack Developer & API Integrator",
+    role: "Data Engineer & Full Stack Developer",
     roles: [
+      "Data Engineer",
+      "AI Enthusiast",
       "Full Stack Developer",
-      "API Integrator",
-      "Web Developer",
-      "DevOps Enthusiast"
+      "DevOps Enthusiast",
+      "ETL Pipeline Developer",
+      "API Integration Engineer",
+      "Web Developer"
     ],
     description: "I build exceptional digital experiences that make life easier and more enjoyable.",
     cta: "Get in touch",
@@ -87,6 +90,23 @@ export const en = {
     title: "Work Experience",
     subtitle: "My professional journey through various roles and responsibilities.",
     present: "Present",
+    items: {
+      cap4lab: {
+        period: "October 2023 - September 2025",
+        title: "Data Integration Engineer",
+        description: "Development and orchestration of data flows and APIs with MuleSoft.",
+        skills: [
+          "Data flow development and orchestration",
+          "Secure API design with MuleSoft",
+          "Integration pipeline implementation",
+          "Testing with MUnit",
+          "CI/CD with Jenkins and GitLab",
+          "Deployment on CloudHub",
+          "Cross-application data transformation",
+          "TLS & API security"
+        ]
+      }
+    },
     roles: {
       apprenticeIT: "Junior Integration Engineer",
       apprenticeTech: "Web Developer",
@@ -130,109 +150,124 @@ export const en = {
     title: "About Me",
     description: "A passionate Data Engineer with a strong foundation in both data technologies and full stack development. I love turning complex problems into simple, beautiful, and intuitive solutions.",
     yearsExperience: "Years",
-    passionate: "Master's student in Data Engineering & AI, passionate about data valorization and innovation. Curious and autonomous, I love taking on challenges and learning new technologies.",
-    currentStudy: "I have acquired solid skills in API development, data engineering, and full stack development, which I wish to put to use in ambitious projects. Looking for an internship starting January 2026 to contribute to data engineering and AI projects.",
-    hobbies: "Outside of coding, I'm interested in music, football, cinema, and reading.",
+    passionate: "Master's student in Data Engineering & Artificial Intelligence at ESGI Paris, passionate about data, artificial intelligence and distributed systems.",
+    currentStudy: "I am currently looking for an apprenticeship in Data Analyst, Data Scientist or Artificial Intelligence starting September 2026, for a duration of 12 to 24 months with a schedule of 3 weeks in company and 1 week at school.",
+    hobbies: "I have experience in data integration, ETL pipeline development and secure API design with MuleSoft. Curious, autonomous and rigorous, I enjoy designing intelligent data solutions combining Machine Learning, data visualization and automation.",
     languages: "Languages",
-    languageNames: "French, English, Wolof",
+    languageNames: "French (Fluent), English (Advanced)",
     downloadCV: "Download CV",
   },
   skills: {
     title: "My Skills",
     subtitle: "A comprehensive toolkit of technologies and methodologies I've mastered throughout my journey.",
     sections: {
-      programming: "Programming Languages",
-      web: "Web Technologies",
-      devops: "DevOps & Tools",
+      programmingLanguages: "Programming Languages",
+      dataAndAI: "Data & AI",
+      webTechnologies: "Web Technologies",
+      devOpsAndCloud: "DevOps & Cloud",
       databases: "Databases",
-      softSkills: "Soft Skills",
+      softSkills: "Soft Skills"
     },
+    softSkillItems: {
+      teamwork: "Teamwork",
+      autonomy: "Autonomy",
+      curiosity: "Curiosity",
+      rigor: "Rigor",
+      creativity: "Creativity",
+      adaptability: "Adaptability",
+      communication: "Communication"
+    }
   },
   projects: {
     title: "My Projects",
     subtitle: "Explore a selection of my latest projects, showcasing my skills and experience.",
     viewProject: "View Project",
     liveDemo: "Live Demo",
+    viewSourceCode: "View source code",
     viewAllProjects: "View All Projects on GitHub",
     learnMore: "Learn more",
+    fullscreen: "View fullscreen",
     items: {
-      faqApp: {
-        title: "EPSI FAQ Application",
-        description: "Web application allowing learners and instructors to ask and answer frequently asked questions."
+      joj2026: {
+        title: "Dakar Urban Traffic – JOJ 2026",
+        description:
+          "Data analysis and urban traffic prediction project using Python and Machine Learning to anticipate congestion during the 2026 Youth Olympic Games.",
+        clientType: "Data & Machine Learning",
+        imageAlt: "JOJ 2026 project preview",
       },
-      boardGame: {
-        title: "Board Game",
-        description: "A multiplayer board game developed with Java and React Native, featuring real-time gameplay and local SQLite storage."
-      },
-      maisonSaba: {
-        title: "Maison Saba",
-        description: "E-commerce website for traditional Senegalese boubous. Built with Next.js, featuring a modern design, product catalog, and secure payment integration."
-      },
-      stockManager: {
-        title: "Stock Management Project",
-        description: "Web application developed with React for the frontend and Node.js + Express or Django for the backend, allowing product management, stock movement tracking, and critical threshold alerts."
-      },
-      cvManager: {
-        title: "CV Management Project",
-        description: "Platform built with React and Firebase (or MongoDB + Node.js) to centralize CVs, filter by skills or experience, and intuitively browse profiles."
-      },
-      contactsManager: {
-        title: "Contacts Management Project",
-        description: "Full-stack application using React for the interface and Supabase or Django REST for the database and APIs, offering creation, organization, and search of professional or personal contacts."
-      },
-      aztech: {
-        title: "AZTECH",
-        description: "One-page website developed for a finishing works company. Built with React.js, styled with Tailwind CSS, featuring Framer Motion animations and EmailJS contact form integration."
-      },
-      fcom: {
-        title: "F-COM",
-        description: "Showcase website designed for a company offering smart solutions. Includes a filterable project gallery, training registration form, legal pages, and smooth animations."
-      },
-      khalilCollection: {
-        title: "Khalil Collection",
-        description: "E-commerce site for the African fashion brand Khalil Collection, featuring custom-made creations and unique pieces. The project combines a React frontend with a Node.js backend for a complete user experience."
+      burnoutCheck: {
+        title: "BurnoutCheck",
+        description:
+          "Intelligent application for predicting burnout risk based on Machine Learning and behavioral data, with SHAP explainability.",
+        clientType: "AI & Data",
+        imageAlt: "BurnoutCheck preview",
       },
       socabeg: {
         title: "SOCABEG",
-        description: "Redesign of a corporate website for a construction and real estate company. Clean design, smooth animations, and responsive layout."
+        description:
+          "Professional website for a construction company featuring services, completed projects, and an online quote request system.",
+        clientType: "Construction",
+        imageAlt: "SOCABEG website preview",
       },
-      salesAnalytics: {
-        title: "Sales Analytics",
-        description: "Personal sales data analysis project developed in 2025. Using SQL for data extraction and transformation, and Power BI for creating interactive dashboards to visualize key performance indicators."
+      khalilCollection: {
+        title: "Khalil Collection",
+        description:
+          "Online store for a premium fashion brand with a filterable catalog, custom orders, and integrated stock management.",
+        clientType: "Fashion & e-commerce",
+        imageAlt: "Khalil Collection preview",
       },
-      mlPrediction: {
-        title: "Customer Churn Prediction",
-        description: "Personal machine learning project developed in 2025. Using Python and Pandas for data cleaning and preparation, and a Random Forest model to predict customer churn with result visualization."
-      }
+      noppalJaay: {
+        title: "Noppal Jaay",
+        description:
+          "Conversational commerce SaaS enabling merchants to create an online store, manage their catalog and orders with WhatsApp integration.",
+        clientType: "SaaS & retail",
+        imageAlt: "Noppal Jaay preview",
+      },
+      magouGlow: {
+        title: "MagouGlow Shop",
+        description:
+          "Premium e-commerce store specializing in skincare and beauty products with a modern user experience.",
+        clientType: "Beauty & e-commerce",
+        imageAlt: "MagouGlow Shop preview",
+      },
+      sengeoMap: {
+        title: "SengeoMap",
+        description:
+          "Interactive web mapping application for visualizing and exploring geographic data.",
+        clientType: "Mapping & data",
+        imageAlt: "SengeoMap preview",
+      },
+      yoonExpress: {
+        title: "Yoon Express",
+        description:
+          "Intercity shuttle booking platform with search, reservation, secure payment, and user, driver, and admin dashboards.",
+        clientType: "Mobility & SaaS",
+        imageAlt: "Yoon Express preview",
+      },
+      rentyx: {
+        title: "Rentyx",
+        description:
+          "Digital online booking and rental platform with a smooth and modern user experience.",
+        clientType: "Rental & booking",
+        imageAlt: "Rentyx preview",
+      },
     }
   },
   education: {
     title: "Education",
     subtitle: "My academic journey and educational qualifications.",
     items: {
-      dataEngineering: {
-        period: "2025 - 2027",
-        degree: "Master's, Data Engineering & AI",
-        institution: "ESGI, Paris",
-        description: "Specialization in data engineering and artificial intelligence"
+      esgiMaster: {
+        degree: "Master's in Data Engineering & Artificial Intelligence",
+        description: "Specialization in Data Engineering, AI, Machine Learning and distributed systems."
       },
-      apiMaster: {
-        period: "2023 - 2025",
-        degree: "Master's, Full Lifecycle API",
-        institution: "ESTIAM, Paris",
-        description: "Advanced training in API development and management"
+      estiamMaster: {
+        degree: "Master's in Full Lifecycle API Management",
+        description: "Advanced training in API development, security and management."
       },
-      bachelor: {
-        period: "2020 - 2023",
-        degree: "Bachelor's, DevOps",
-        institution: "EPSI, Paris",
-        description: "Training in development and operations"
-      },
-      bac: {
-        period: "2017 - 2018",
-        degree: "Scientific Baccalaureate S2",
-        institution: "Lycée Saldia, Dakar",
-        description: "With honors"
+      epsiBachelor: {
+        degree: "Bachelor DevOps CDA Full Stack",
+        description: "Training in full stack development, DevOps and software architecture."
       }
     }
   },

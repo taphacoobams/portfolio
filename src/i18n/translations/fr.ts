@@ -71,12 +71,15 @@ export const fr = {
   },
   hero: {
     greeting: "Bonjour, je suis",
-    role: "Développeur Full Stack & Intégrateur API",
+    role: "Data Engineer & Développeur Full Stack",
     roles: [
+      "Data Engineer",
+      "Passionné IA",
       "Développeur Full Stack",
-      "Intégrateur API",
-      "Développeur Web",
-      "Passionné DevOps"
+      "Passionné DevOps",
+      "Développeur de pipelines ETL",
+      "Ingénieur intégration API",
+      "Développeur Web"
     ],
     description: "Je crée des expériences numériques exceptionnelles qui rendent la vie plus simple et plus agréable.",
     cta: "Me contacter",
@@ -87,28 +90,55 @@ export const fr = {
     title: "À Propos de Moi",
     description: "Un ingénieur de données passionné avec une solide base en technologies de données et développement full stack. J'aime transformer des problèmes complexes en solutions simples, belles et intuitives.",
     yearsExperience: "Années",
-    passionate: "Étudiant en Master Data Engineering & Intelligence Artificielle, passionné par la valorisation des données et l'innovation. Curieux et autonome, j'aime relever des challenges et apprendre de nouvelles technologies.",
-    currentStudy: "J'ai acquis des compétences solides en développement d'API, ingénierie des données et développement full stack, que je souhaite mettre à profit dans des projets ambitieux. Je recherche une alternance à partir de janvier 2026 pour contribuer à des projets en Data Engineering et Intelligence Artificielle.",
-    hobbies: "En dehors du code, je m'intéresse à la musique, au football, au cinéma et à la lecture.",
+    passionate: "Étudiant en Master Data Engineering & Intelligence Artificielle à l'ESGI Paris, passionné par la data, l'intelligence artificielle et les systèmes distribués.",
+    currentStudy: "Je suis actuellement à la recherche d'une alternance en Data Analyst, Data Scientist ou Intelligence Artificielle à partir de septembre 2026, pour une durée de 12 à 24 mois avec un rythme de 3 semaines en entreprise et 1 semaine en école.",
+    hobbies: "Je possède une expérience en intégration de données, développement de pipelines ETL et conception d'API sécurisées avec MuleSoft. Curieux, autonome et rigoureux, j'aime concevoir des solutions data intelligentes mêlant Machine Learning, visualisation de données et automatisation.",
     languages: "Langues",
-    languageNames: "Français, Anglais, Wolof",
+    languageNames: "Français (Courant), Anglais (Avancé)",
     downloadCV: "Télécharger CV"
   },
   skills: {
     title: "Mes Compétences",
     subtitle: "Une boîte à outils complète de technologies et méthodologies que j'ai maîtrisées tout au long de mon parcours.",
     sections: {
-      programming: "Langages de Programmation",
-      web: "Technologies Web",
-      devops: "DevOps & Outils",
+      programmingLanguages: "Langages de Programmation",
+      dataAndAI: "Data & IA",
+      webTechnologies: "Technologies Web",
+      devOpsAndCloud: "DevOps & Cloud",
       databases: "Bases de Données",
       softSkills: "Compétences Générales"
+    },
+    softSkillItems: {
+      teamwork: "Esprit d'équipe",
+      autonomy: "Autonomie",
+      curiosity: "Curiosité",
+      rigor: "Rigueur",
+      creativity: "Créativité",
+      adaptability: "Adaptabilité",
+      communication: "Communication"
     }
   },
   experience: {
     title: "Expérience Professionnelle",
     subtitle: "Mon parcours professionnel à travers différents rôles et responsabilités.",
     present: "Présent",
+    items: {
+      cap4lab: {
+        period: "Octobre 2023 - Septembre 2025",
+        title: "Ingénieur intégration de données",
+        description: "Développement et orchestration de flux de données et APIs avec MuleSoft.",
+        skills: [
+          "Développement et orchestration de flux de données",
+          "Conception d'API sécurisées sous MuleSoft",
+          "Implémentation de pipelines d'intégration",
+          "Tests avec MUnit",
+          "CI/CD avec Jenkins et GitLab",
+          "Déploiement sur CloudHub",
+          "Transformation de données inter-applicatives",
+          "TLS & sécurité API"
+        ]
+      }
+    },
     roles: {
       apprenticeIT: "Apprenti Ingénieur Intégrateur",
       apprenticeTech: "Développeur Web",
@@ -153,86 +183,91 @@ export const fr = {
     subtitle: "Découvrez une sélection de mes derniers projets, mettant en valeur mes compétences et mon expérience.",
     viewProject: "Voir le Projet",
     liveDemo: "Démo en Direct",
+    viewSourceCode: "Voir le code source",
     viewAllProjects: "Voir Tous les Projets sur GitHub",
     learnMore: "En savoir plus",
+    fullscreen: "Voir en plein écran",
     items: {
-      faqApp: {
-        title: "Application FAQ EPSI",
-        description: "Application web permettant aux apprenants et instructeurs de poser et répondre à des questions fréquentes."
+      joj2026: {
+        title: "Trafic urbain Dakar – JOJ 2026",
+        description:
+          "Projet d'analyse de données et de prédiction du trafic urbain utilisant Python et le Machine Learning afin d'anticiper les congestions pendant les JOJ 2026.",
+        clientType: "Data & Machine Learning",
+        imageAlt: "Aperçu projet JOJ 2026",
       },
-      boardGame: {
-        title: "Jeu de Plateau",
-        description: "Un jeu de plateau multijoueur développé avec Java et React Native, avec gameplay en temps réel et stockage SQLite local."
-      },
-      maisonSaba: {
-        title: "Maison Saba",
-        description: "Site e-commerce de boubous traditionnels sénégalais. Développé avec Next.js, comprenant un design moderne, un catalogue de produits et une intégration de paiement sécurisée."
-      },
-      stockManager: {
-        title: "Projet de gestion de stocks",
-        description: "Application web développée avec React pour le front-end et Node.js + Express ou Django pour le back-end, permettant de gérer les produits, suivre les mouvements de stock et recevoir des alertes de seuil critique."
-      },
-      cvManager: {
-        title: "Projet de gestion de CV",
-        description: "Plateforme construite avec React et Firebase (ou MongoDB + Node.js) pour centraliser les CV, permettre le filtrage par compétences ou expériences, et consulter les profils de manière intuitive."
-      },
-      contactsManager: {
-        title: "Projet de gestion de contacts",
-        description: "Application full-stack utilisant React pour l'interface et Supabase ou Django REST pour la base de données et les API, offrant la création, organisation et recherche de contacts professionnels ou personnels."
-      },
-      aztech: {
-        title: "AZTECH",
-        description: "Site one-page développé pour une entreprise de second œuvre. Conception avec React.js, Tailwind CSS, animations Framer Motion et formulaire de contact EmailJS."
-      },
-      fcom: {
-        title: "F-COM",
-        description: "Site vitrine conçu pour une entreprise de solutions connectées. Inclut une galerie de réalisations filtrables, formulaire d'inscription à la formation, pages légales, et animations interactives."
-      },
-      khalilCollection: {
-        title: "Khalil Collection",
-        description: "Site e-commerce pour la marque de mode africaine Khalil Collection, présentant des créations sur mesure et des pièces uniques. Le projet combine un frontend React avec un backend Node.js pour offrir une expérience utilisateur complète."
+      burnoutCheck: {
+        title: "BurnoutCheck",
+        description:
+          "Application intelligente de prédiction du risque de burnout basée sur le Machine Learning et des données comportementales, avec explicabilité SHAP.",
+        clientType: "IA & Data",
+        imageAlt: "Aperçu BurnoutCheck",
       },
       socabeg: {
         title: "SOCABEG",
-        description: "Refonte du site corporatif pour une entreprise de BTP et d'immobilier. Design épuré, animations fluides et mise en page responsive."
+        description:
+          "Site web professionnel pour une entreprise de BTP avec présentation des services, projets réalisés et système de demande de devis en ligne.",
+        clientType: "BTP & construction",
+        imageAlt: "Aperçu du site SOCABEG",
       },
-      salesAnalytics: {
-        title: "Analyse des Ventes",
-        description: "Projet personnel d'analyse de données de ventes développé en 2025. Utilisation de SQL pour l'extraction et la transformation des données, et Power BI pour la création de tableaux de bord interactifs permettant de visualiser les indicateurs de performance clés."
+      khalilCollection: {
+        title: "Khalil Collection",
+        description:
+          "Boutique en ligne pour une marque de mode premium avec catalogue filtrable, commandes personnalisées et gestion des stocks intégrée.",
+        clientType: "Mode & e-commerce",
+        imageAlt: "Aperçu Khalil Collection",
       },
-      mlPrediction: {
-        title: "Prédiction de Churn Client",
-        description: "Projet personnel de machine learning développé en 2025. Utilisation de Python et Pandas pour le nettoyage et la préparation des données, et d'un modèle Random Forest pour prédire les départs clients avec visualisation des résultats."
-      }
+      noppalJaay: {
+        title: "Noppal Jaay",
+        description:
+          "SaaS de commerce conversationnel permettant aux commerçants de créer une boutique en ligne, gérer leur catalogue et piloter leurs commandes avec intégration WhatsApp.",
+        clientType: "SaaS & retail",
+        imageAlt: "Aperçu Noppal Jaay",
+      },
+      magouGlow: {
+        title: "MagouGlow Shop",
+        description:
+          "Boutique e-commerce premium spécialisée dans les produits skincare et beauté avec une expérience utilisateur moderne.",
+        clientType: "Beauté & e-commerce",
+        imageAlt: "Aperçu MagouGlow Shop",
+      },
+      sengeoMap: {
+        title: "SengeoMap",
+        description:
+          "Application web cartographique interactive permettant la visualisation et l'exploration de données géographiques.",
+        clientType: "Cartographie & data",
+        imageAlt: "Aperçu SengeoMap",
+      },
+      yoonExpress: {
+        title: "Yoon Express",
+        description:
+          "Plateforme de réservation de navettes interurbaines permettant la recherche, la réservation et le paiement sécurisé de trajets avec espaces utilisateur, chauffeur et administration.",
+        clientType: "Mobilité & SaaS",
+        imageAlt: "Aperçu Yoon Express",
+      },
+      rentyx: {
+        title: "Rentyx",
+        description:
+          "Plateforme digitale de réservation et location en ligne avec une expérience utilisateur fluide et moderne.",
+        clientType: "Location & réservation",
+        imageAlt: "Aperçu Rentyx",
+      },
     }
   },
   education: {
     title: "Formation",
     subtitle: "Mon parcours académique et mes qualifications.",
     items: {
-      dataEngineering: {
-        period: "2025 - 2027",
-        degree: "Master, Data Engineering & IA",
-        institution: "ESGI, Paris",
-        description: "Spécialisation en ingénierie des données et intelligence artificielle"
+      esgiMaster: {
+        degree: "Master Data Engineering & Intelligence Artificielle",
+        description: "Spécialisation en Data Engineering, IA, Machine Learning et systèmes distribués."
       },
-      apiMaster: {
-        period: "2023 - 2025",
-        degree: "Master, Full Lifecycle API",
-        institution: "ESTIAM, Paris",
-        description: "Formation approfondie en développement et gestion d'API"
+      estiamMaster: {
+        degree: "Master Full Lifecycle API Management",
+        description: "Formation approfondie en développement, sécurité et gestion d'API."
       },
-      bachelor: {
-        period: "2020 - 2023",
-        degree: "Bachelor, DevOps",
-        institution: "EPSI, Paris",
-        description: "Formation en développement et opérations"
-      },
-      bac: {
-        period: "2017 - 2018",
-        degree: "Baccalauréat S2",
-        institution: "Lycée Saldia, Dakar",
-        description: "Mention Assez-bien"
+      epsiBachelor: {
+        degree: "Bachelor DevOps CDA Full Stack",
+        description: "Formation en développement full stack, DevOps et architecture logicielle."
       }
     }
   },

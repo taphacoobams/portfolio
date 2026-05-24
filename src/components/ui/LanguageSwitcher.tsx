@@ -26,7 +26,7 @@ export const LanguageSwitcher: React.FC = () => {
         >
           <span className="w-6 h-6 rounded-full overflow-hidden">
             <img
-              src={language === 'en' ? '/flags/us.svg' : '/flags/fr.svg'}
+              src={language === 'en' ? '/flags/uk.svg' : '/flags/fr.svg'}
               alt={language === 'en' ? 'English' : 'Français'}
               className="w-full h-full object-cover"
             />
