@@ -1,4 +1,14 @@
 node_modules
-dist
+.next
+out
+coverage
+playwright-report
+test-results
+*.tsbuildinfo
+next-env.d.ts
 .DS_Store
-*.tar.gz
+.env
+.env.*
+!.env.example
+.vercel
+.hallmark

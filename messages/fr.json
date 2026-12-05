@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "title": "Moustapha Sambe — Data Engineering, IA & Software Engineering",
+    "description": "Portfolio de Moustapha Sambe, étudiant en Master Intelligence Artificielle et Big Data à l’ESGI Paris : intégration de données, machine learning, IA et développement logiciel.",
+    "projectsTitle": "Projets",
+    "projectsDescription": "Projets Data, IA et logiciels de Moustapha Sambe : projets personnels et réalisations clients."
+  },
+  "nav": {
+    "skip": "Aller au contenu",
+    "home": "Accueil",
+    "about": "Profil",
+    "projects": "Projets",
+    "journey": "Parcours",
+    "games": "Jeu",
+    "contact": "Contact",
+    "cv": "CV",
+    "menu": "Menu",
+    "close": "Fermer",
+    "language": "Langue",
+    "switchTo": "English version"
+  },
+  "intro": {
+    "skip": "Passer l’introduction"
+  },
+  "hero": {
+    "lead": "Je construis la chaîne complète : des données brutes au modèle, du modèle au produit.",
+    "ctaProjects": "Découvrir mes projets",
+    "ctaCv": "Télécharger mon CV",
+    "ctaContact": "Me contacter",
+    "fieldLabel": "Animation : des paquets de données traversent un réseau de neurones, des sources jusqu’au produit.",
+    "layers": [
+      "sources",
+      "pipelines",
+      "modèles",
+      "API",
+      "produit"
+    ],
+    "roles": [
+      "Data Engineer",
+      "Full Stack Developer",
+      "Data Integration Engineer",
+      "Data Analyst / BI",
+      "Passionné d’IA",
+      "Développeur Machine Learning",
+      "Ingénieur intégration API"
+    ],
+    "iam": "Je suis"
+  },
+  "about": {
+    "title": "Profil",
+    "statement": "Je suis étudiant en Master Intelligence Artificielle et Big Data à l’ESGI Paris. Avant cela, j’ai passé deux ans chez CAP4LAB à faire circuler la donnée entre des systèmes qui ne se parlaient pas, puis j’ai transformé des données de chantier en tableaux de bord chez SOCABEG. Aujourd’hui, je veux mettre ces compétences au service d’une équipe technique, sur des projets concrets en data et en intelligence artificielle.",
+    "pillars": [
+      {
+        "title": "Données",
+        "text": "Intégration, pipelines, transformation et qualité. Mon socle, construit en entreprise avec MuleSoft, DataWeave et des APIs REST."
+      },
+      {
+        "title": "Intelligence",
+        "text": "Machine learning, explicabilité et IA générative : ce que j’approfondis en Master et dans mes projets."
+      },
+      {
+        "title": "Produit",
+        "text": "Interfaces, backends et déploiement, parce qu’un modèle n’a de valeur qu’une fois utilisé."
+      }
+    ],
+    "languages": "Langues",
+    "softSkills": "Qualités",
+    "interests": "Centres d’intérêt",
+    "skills": "Compétences"
+  },
+  "projects": {
+    "title": "Projets",
+    "intro": "Mes projets Data et IA, et deux réalisations web, chacun avec mon rôle exact.",
+    "filters": {
+      "all": "Tous",
+      "analytics": "Data Analytics",
+      "data-engineering": "Data Engineering",
+      "data-science": "Data Science",
+      "ai": "Artificial Intelligence",
+      "automation": "Automation",
+      "full-stack": "Full Stack",
+      "client": "Projets clients"
+    },
+    "filterLabel": "Filtrer les projets",
+    "count": "{count, plural, =0 {Aucun projet} one {# projet} other {# projets}}",
+    "status": {
+      "live": "En ligne",
+      "completed": "Terminé",
+      "prototype": "Prototype",
+      "in-progress": "En développement",
+      "offline": "Démo hors ligne"
+    },
+    "provenance": {
+      "personal": "Projet personnel",
+      "client": "Projet client · HypeTech Digital"
+    },
+    "details": "Voir le projet",
+    "demo": "Démo",
+    "code": "Code",
+    "private": "Dépôt privé",
+    "seeAll": "Tous les projets",
+    "empty": "Aucun projet dans cette catégorie."
+  },
+  "project": {
+    "back": "Retour aux projets",
+    "overview": "Présentation",
+    "problem": "Problématique",
+    "goals": "Objectifs",
+    "solution": "Solution",
+    "role": "Mon rôle",
+    "features": "Fonctionnalités",
+    "architecture": "Architecture",
+    "stack": "Stack technique",
+    "steps": "Étapes de réalisation",
+    "results": "Résultats",
+    "resultsSource": "Source : {source}",
+    "models": "Comparaison des modèles",
+    "modelsSource": "Données : {source}",
+    "metric": "Métrique",
+    "model": "Modèle",
+    "accuracy": "Accuracy",
+    "f1": "F1",
+    "rocAuc": "ROC-AUC",
+    "cvF1": "F1 (CV 5 plis)",
+    "best": "retenu",
+    "limits": "Limites",
+    "gallery": "Aperçu",
+    "demo": "Démonstration",
+    "openDemo": "Ouvrir la démo",
+    "repository": "Repository",
+    "openRepo": "Voir le code sur GitHub",
+    "privateRepo": "Ce dépôt est privé : le code peut être présenté en entretien.",
+    "noDemo": "Pas de démo publique pour le moment.",
+    "related": "Projets similaires",
+    "sector": "Domaine",
+    "year": "Année",
+    "status": "Statut"
+  },
+  "experience": {
+    "title": "Expériences",
+    "intro": "Les missions telles qu’elles figurent dans mon CV."
+  },
+  "education": {
+    "title": "Formation",
+    "school": "École",
+    "degree": "Diplôme",
+    "period": "Période"
+  },
+  "github": {
+    "title": "Activité GitHub",
+    "intro": "Une sélection de mes dépôts : les projets data, et un ou deux projets web. Données lues en direct sur l’API GitHub.",
+    "followers": "Abonnés",
+    "since": "Sur GitHub depuis",
+    "languages": "Langages de cette sélection",
+    "recent": "Récemment mis à jour",
+    "updated": "Mis à jour le {date}",
+    "profile": "Voir le profil GitHub",
+    "unavailable": "L’API GitHub ne répond pas pour le moment. Le profil reste accessible directement.",
+    "noDescription": "Sans description",
+    "shown": "Dépôts présentés"
+  },
+  "openSource": {
+    "title": "Open Source Explorations",
+    "intro": "Des dépôts externes que j’étudie. Ce ne sont ni mes projets ni des contributions : ce sont mes références.",
+    "license": "Licence {license}",
+    "visit": "Voir {repo} sur GitHub"
+  },
+  "games": {
+    "title": "The Playground",
+    "subtitle": "Think. Build. Play.",
+    "intro": "Une pause entre deux projets : une course infinie à l’ancienne, jouable au clavier ou au doigt. Votre record reste sur votre appareil.",
+    "name": "Sahel Run",
+    "play": "Lancer le jeu",
+    "loading": "Chargement du jeu…",
+    "best": "Record : {score}",
+    "noBest": "Pas encore de record",
+    "help": "Espace ou ↑ pour sauter, ↓ pour se baisser, P pour la pause. Sur mobile : touchez le haut de l’écran pour sauter, le bas pour vous baisser.",
+    "gameOver": "Partie terminée",
+    "ready": "Appuyez sur Espace ou touchez pour courir",
+    "paused": "Pause",
+    "jump": "Sauter",
+    "duck": "Se baisser",
+    "canvasLabel": "Sahel Run : un coureur traverse le désert, saute les rochers et les cactus, se baisse sous les oiseaux."
+  },
+  "contact": {
+    "title": "Travaillons ensemble",
+    "intro": "Une alternance, un stage, un projet data ou IA : écrivez-moi, je réponds personnellement.",
+    "name": "Nom",
+    "email": "Email",
+    "subject": "Sujet",
+    "message": "Message",
+    "honeypot": "Laissez ce champ vide",
+    "send": "Envoyer le message",
+    "sending": "Envoi…",
+    "success": "Merci, votre message est bien parti. Je vous réponds rapidement.",
+    "errors": {
+      "name": "Indiquez votre nom (2 caractères minimum).",
+      "email": "Indiquez une adresse email valide.",
+      "subject": "Indiquez un sujet (2 caractères minimum).",
+      "message": "Votre message doit faire au moins 10 caractères.",
+      "rate": "Trop d’envois rapprochés. Réessayez dans quelques minutes.",
+      "server": "L’envoi a échoué. Vous pouvez m’écrire directement à {email}.",
+      "notConfigured": "Le formulaire n’est pas encore relié à une messagerie. Écrivez-moi directement à {email}.",
+      "spam": "Envoi refusé. Réessayez dans quelques secondes."
+    },
+    "direct": "Ou directement",
+    "location": "Basé à Paris"
+  },
+  "footer": {
+    "built": "Conçu et développé par Moustapha Sambe avec Next.js et TypeScript.",
+    "source": "Code source",
+    "top": "Haut de page"
+  },
+  "common": {
+    "loading": "Chargement…",
+    "error": "Une erreur est survenue",
+    "errorText": "Cette partie de la page n’a pas pu s’afficher.",
+    "retry": "Réessayer",
+    "notFound": "Page introuvable",
+    "notFoundText": "Cette page n’existe pas, ou plus. Le reste du site, lui, est bien là.",
+    "backHome": "Retour à l’accueil",
+    "restart": "Recommencer",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "start": "Commencer",
+    "score": "Score"
+  }
+}

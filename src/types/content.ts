@@ -1,0 +1,101 @@
+export type Locale = 'fr' | 'en';
+
+/** Texte localisé. */
+export type L = Record<Locale, string>;
+
+export type ProjectCategory =
+  | 'analytics'
+  | 'data-engineering'
+  | 'data-science'
+  | 'ai'
+  | 'automation'
+  | 'full-stack'
+  | 'client';
+
+export type ProjectStatus = 'live' | 'completed' | 'prototype' | 'in-progress' | 'offline';
+
+export type Provenance = 'personal' | 'client';
+
+export type ArchitectureNode = {
+  id: string;
+  label: string;
+  /** Colonne du diagramme (0 = sources). */
+  layer: number;
+  note?: L;
+};
+
+export type ProjectResult = {
+  label: L;
+  value: string;
+  /** D'où vient le chiffre (fichier du dépôt, README…). Obligatoire : aucun chiffre sans source. */
+  source: string;
+};
+
+export type ModelMetric = {
+  model: string;
+  accuracy: number;
+  f1: number;
+  rocAuc: number;
+  cvF1: number;
+};
+
+export type Project = {
+  slug: string;
+  title: string;
+  provenance: Provenance;
+  categories: ProjectCategory[];
+  status: ProjectStatus;
+  year: string;
+  sector: L;
+  summary: L;
+  /** Les champs ci-dessous alimentent la page détaillée. */
+  problem?: L;
+  goals?: L[];
+  solution?: L;
+  role: L;
+  features?: { title: L; text: L }[];
+  architecture?: { nodes: ArchitectureNode[]; edges: [string, string][]; caption: L };
+  stack: { label: L; items: string[] }[];
+  steps?: L[];
+  results?: ProjectResult[];
+  modelMetrics?: { source: string; caption: L; rows: ModelMetric[] };
+  limits?: L;
+  image?: string;
+  imageAlt?: L;
+  demo?: string;
+  repo?: string;
+  /** Dépôt privé : jamais de lien, une mention. */
+  repoPrivate?: boolean;
+  featured?: boolean;
+  /** Projet « phare » avec page détaillée complète. */
+  caseStudy?: boolean;
+};
+
+export type Experience = {
+  id: string;
+  company: string;
+  role: string;
+  location: string;
+  start: string;
+  end: string;
+  period: L;
+  missions: L[];
+  highlight: L;
+  tags: string[];
+};
+
+export type Education = {
+  id: string;
+  school: string;
+  degree: string;
+  location: string;
+  period: L;
+};
+
+export type Domain = {
+  id: string;
+  title: string;
+  lead: L;
+  items: string[];
+  projects: string[];
+};

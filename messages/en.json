@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "title": "Moustapha Sambe — Data Engineering, AI & Software Engineering",
+    "description": "Portfolio of Moustapha Sambe, Master’s student in Artificial Intelligence and Big Data at ESGI Paris: data integration, machine learning, AI and software development.",
+    "projectsTitle": "Projects",
+    "projectsDescription": "Data, AI and software projects by Moustapha Sambe: personal projects and client work."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "about": "Profile",
+    "projects": "Projects",
+    "journey": "Journey",
+    "games": "Game",
+    "contact": "Contact",
+    "cv": "CV",
+    "menu": "Menu",
+    "close": "Close",
+    "language": "Language",
+    "switchTo": "Version française"
+  },
+  "intro": {
+    "skip": "Skip intro"
+  },
+  "hero": {
+    "lead": "I build the whole chain: from raw data to model, from model to product.",
+    "ctaProjects": "Explore my projects",
+    "ctaCv": "Download my CV",
+    "ctaContact": "Contact me",
+    "fieldLabel": "Animation: data packets travel through a neural network, from sources to product.",
+    "layers": [
+      "sources",
+      "pipelines",
+      "models",
+      "API",
+      "product"
+    ],
+    "roles": [
+      "Data Engineer",
+      "Full Stack Developer",
+      "Data Integration Engineer",
+      "Data Analyst / BI",
+      "AI Enthusiast",
+      "Machine Learning Developer",
+      "API Integration Engineer"
+    ],
+    "iam": "I am"
+  },
+  "about": {
+    "title": "Profile",
+    "statement": "I am a Master’s student in Artificial Intelligence and Big Data at ESGI Paris. Before that, I spent two years at CAP4LAB moving data between systems that did not talk to each other, then turned construction-site data into dashboards at SOCABEG. Today I want to put these skills to work in a technical team, on concrete data and artificial intelligence projects.",
+    "pillars": [
+      {
+        "title": "Data",
+        "text": "Integration, pipelines, transformation and quality. My foundation, built on the job with MuleSoft, DataWeave and REST APIs."
+      },
+      {
+        "title": "Intelligence",
+        "text": "Machine learning, explainability and generative AI: what I am deepening in my Master’s and in my projects."
+      },
+      {
+        "title": "Product",
+        "text": "Interfaces, backends and deployment, because a model only matters once it is used."
+      }
+    ],
+    "languages": "Languages",
+    "softSkills": "Strengths",
+    "interests": "Interests",
+    "skills": "Skills"
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "My data and AI projects, plus two web builds, each with my exact role.",
+    "filters": {
+      "all": "All",
+      "analytics": "Data Analytics",
+      "data-engineering": "Data Engineering",
+      "data-science": "Data Science",
+      "ai": "Artificial Intelligence",
+      "automation": "Automation",
+      "full-stack": "Full Stack",
+      "client": "Client projects"
+    },
+    "filterLabel": "Filter projects",
+    "count": "{count, plural, =0 {No projects} one {# project} other {# projects}}",
+    "status": {
+      "live": "Live",
+      "completed": "Completed",
+      "prototype": "Prototype",
+      "in-progress": "In development",
+      "offline": "Demo offline"
+    },
+    "provenance": {
+      "personal": "Personal project",
+      "client": "Client project · HypeTech Digital"
+    },
+    "details": "View project",
+    "demo": "Demo",
+    "code": "Code",
+    "private": "Private repository",
+    "seeAll": "All projects",
+    "empty": "No project in this category."
+  },
+  "project": {
+    "back": "Back to projects",
+    "overview": "Overview",
+    "problem": "Problem",
+    "goals": "Goals",
+    "solution": "Solution",
+    "role": "My role",
+    "features": "Features",
+    "architecture": "Architecture",
+    "stack": "Tech stack",
+    "steps": "How it was built",
+    "results": "Results",
+    "resultsSource": "Source: {source}",
+    "models": "Model comparison",
+    "modelsSource": "Data: {source}",
+    "metric": "Metric",
+    "model": "Model",
+    "accuracy": "Accuracy",
+    "f1": "F1",
+    "rocAuc": "ROC-AUC",
+    "cvF1": "F1 (5-fold CV)",
+    "best": "selected",
+    "limits": "Limitations",
+    "gallery": "Preview",
+    "demo": "Demo",
+    "openDemo": "Open the demo",
+    "repository": "Repository",
+    "openRepo": "View the code on GitHub",
+    "privateRepo": "This repository is private: the code can be walked through in an interview.",
+    "noDemo": "No public demo yet.",
+    "related": "Related projects",
+    "sector": "Domain",
+    "year": "Year",
+    "status": "Status"
+  },
+  "experience": {
+    "title": "Experience",
+    "intro": "Assignments as they appear in my CV."
+  },
+  "education": {
+    "title": "Education",
+    "school": "School",
+    "degree": "Degree",
+    "period": "Period"
+  },
+  "github": {
+    "title": "GitHub activity",
+    "intro": "A selection of my repositories: the data projects, plus one or two web projects. Data read live from the GitHub API.",
+    "followers": "Followers",
+    "since": "On GitHub since",
+    "languages": "Languages in this selection",
+    "recent": "Recently updated",
+    "updated": "Updated {date}",
+    "profile": "View GitHub profile",
+    "unavailable": "The GitHub API is not responding right now. The profile is still reachable directly.",
+    "noDescription": "No description",
+    "shown": "Repositories shown"
+  },
+  "openSource": {
+    "title": "Open Source Explorations",
+    "intro": "External repositories I study. They are neither my projects nor contributions: they are my references.",
+    "license": "{license} licence",
+    "visit": "View {repo} on GitHub"
+  },
+  "games": {
+    "title": "The Playground",
+    "subtitle": "Think. Build. Play.",
+    "intro": "A break between two projects: an old-school endless runner, playable with keyboard or touch. Your record stays on your device.",
+    "name": "Sahel Run",
+    "play": "Start the game",
+    "loading": "Loading the game…",
+    "best": "Best: {score}",
+    "noBest": "No record yet",
+    "help": "Space or ↑ to jump, ↓ to duck, P to pause. On mobile: tap the top half to jump, the bottom half to duck.",
+    "gameOver": "Game over",
+    "ready": "Press Space or tap to run",
+    "paused": "Pause",
+    "jump": "Jump",
+    "duck": "Duck",
+    "canvasLabel": "Sahel Run: a runner crosses the desert, jumps over rocks and cacti, ducks under birds."
+  },
+  "contact": {
+    "title": "Let’s work together",
+    "intro": "An apprenticeship, an internship, a data or AI project: write to me, I answer personally.",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "honeypot": "Leave this field empty",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Thank you, your message is on its way. I will get back to you soon.",
+    "errors": {
+      "name": "Enter your name (at least 2 characters).",
+      "email": "Enter a valid email address.",
+      "subject": "Enter a subject (at least 2 characters).",
+      "message": "Your message needs at least 10 characters.",
+      "rate": "Too many messages in a short time. Try again in a few minutes.",
+      "server": "Sending failed. You can email me directly at {email}.",
+      "notConfigured": "The form is not connected to a mailbox yet. Email me directly at {email}.",
+      "spam": "Message rejected. Try again in a few seconds."
+    },
+    "direct": "Or directly",
+    "location": "Based in Paris"
+  },
+  "footer": {
+    "built": "Designed and built by Moustapha Sambe with Next.js and TypeScript.",
+    "source": "Source code",
+    "top": "Back to top"
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "Something went wrong",
+    "errorText": "This part of the page could not be displayed.",
+    "retry": "Try again",
+    "notFound": "Page not found",
+    "notFoundText": "This page does not exist, or no longer does. The rest of the site is still here.",
+    "backHome": "Back to home",
+    "restart": "Restart",
+    "pause": "Pause",
+    "resume": "Resume",
+    "start": "Start",
+    "score": "Score"
+  }
+}
