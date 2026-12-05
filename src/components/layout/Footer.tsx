@@ -1,3 +1,4 @@
+import { LogoMark } from '@/components/brand/Logo';
 import { ArrowUp } from 'lucide-react';
 import { getTranslations } from 'next-intl/server';
 import { profile } from '@/content/profile';
@@ -9,6 +10,7 @@ export async function Footer() {
     <footer className="border-t border-line">
       <div className="container-x grid gap-10 py-14 md:grid-cols-[minmax(0,1fr)_auto] md:items-end">
         <div>
+          <LogoMark className="mb-6 w-16" />
           <p className="display text-[length:var(--step-3)]">{profile.name}</p>
           <p className="text-dim mt-3 max-w-md text-[length:var(--step--1)]">{t('built')}</p>
         </div>

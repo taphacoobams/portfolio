@@ -1,5 +1,6 @@
 'use client';
 
+import { LogoMark } from '@/components/brand/Logo';
 import { Download, Menu, X } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useRef, useState } from 'react';
@@ -71,9 +72,10 @@ export function Nav() {
       )}
     >
       <nav className="container-x flex h-16 items-center justify-between gap-6" aria-label={t('home')}>
-        <Link href="/" className="display flex items-center gap-2 text-lg" aria-label={`${profile.name} — ${t('home')}`}>
-          <span aria-hidden className="inline-block size-2.5 rounded-full bg-signal" />
-          <span>M. Sambe</span>
+        <Link href="/" className="display flex items-center gap-3 text-lg" aria-label={`${profile.name} — ${t('home')}`}>
+          <LogoMark className="w-9" />
+          <span className="whitespace-nowrap sm:hidden">M. Sambe</span>
+          <span className="hidden whitespace-nowrap sm:inline">Moustapha Sambe</span>
         </Link>
 
         <ul className="hidden items-center gap-7 text-[0.95rem] md:flex">
