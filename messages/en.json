@@ -37,12 +37,13 @@
     ],
     "roles": [
       "Data Engineer",
+      "AI Engineer",
+      "Data Scientist",
+      "Data Analyst",
+      "Machine Learning Engineer",
       "Full Stack Developer",
-      "Data Integration Engineer",
-      "Data Analyst / BI",
-      "AI Enthusiast",
-      "Machine Learning Developer",
-      "API Integration Engineer"
+      "Web Developer",
+      "Mobile Developer"
     ],
     "iam": "I am"
   },
