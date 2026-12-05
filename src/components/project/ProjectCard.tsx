@@ -1,4 +1,4 @@
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Lock } from 'lucide-react';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
@@ -24,12 +24,12 @@ export function ProjectCard({ project, size = 'md', priority = false }: { projec
             className="object-cover object-top transition-transform duration-700 ease-[var(--ease-out-soft)] group-hover:scale-[1.03]"
           />
         ) : (
-          <ProjectCover slug={project.slug} title={project.title} className="h-full w-full transition-transform duration-700 group-hover:scale-[1.03]" />
+          <ProjectCover slug={project.slug} title={project.title} theme={project.cover} className="h-full w-full transition-transform duration-700 group-hover:scale-[1.03]" />
         )}
       </div>
       <div className="mt-5 flex flex-wrap items-center gap-2 text-[length:var(--step--1)]">
         <span className={project.provenance === 'personal' ? 'text-signal' : 'text-dim'}>{t(`provenance.${project.provenance}`)}</span>
-        <span className="tag">{t(`status.${project.status}`)}</span>
+        {project.status ? <span className="tag">{t(`status.${project.status}`)}</span> : null}
       </div>
       <h3 className="mt-3 text-[length:var(--step-2)]">
         <Link href={`/projects/${project.slug}`} className="after:absolute after:inset-0 group-hover:underline decoration-1 underline-offset-4">
@@ -55,8 +55,16 @@ export function ProjectCard({ project, size = 'md', priority = false }: { projec
           </a>
         ) : null}
         {project.repo ? (
-          <a href={project.repo} target="_blank" rel="noopener noreferrer" className="btn btn-ghost btn-sm">
+          <a
+            href={project.repo}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn-ghost btn-sm"
+            title={project.repoPrivate ? t('private') : undefined}
+          >
+            {project.repoPrivate ? <Lock size={13} aria-hidden /> : null}
             {t('code')}
+            {project.repoPrivate ? <span className="sr-only"> ({t('private')})</span> : null}
             <ArrowUpRight size={14} aria-hidden />
           </a>
         ) : null}

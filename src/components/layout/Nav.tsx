@@ -13,6 +13,7 @@ const links = [
   { href: '/#about', key: 'about' },
   { href: '/#projects', key: 'projects' },
   { href: '/#journey', key: 'journey' },
+  { href: '/#passions', key: 'passions' },
   { href: '/#games', key: 'games' },
   { href: '/#contact', key: 'contact' },
 ] as const;

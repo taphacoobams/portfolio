@@ -17,7 +17,8 @@
     "menu": "Menu",
     "close": "Fermer",
     "language": "Langue",
-    "switchTo": "English version"
+    "switchTo": "English version",
+    "passions": "Passions"
   },
   "intro": {
     "skip": "Passer l’introduction"
@@ -94,7 +95,7 @@
     },
     "details": "Voir le projet",
     "demo": "Démo",
-    "code": "Code",
+    "code": "GitHub",
     "private": "Dépôt privé",
     "seeAll": "Tous les projets",
     "empty": "Aucun projet dans cette catégorie."
@@ -132,7 +133,8 @@
     "related": "Projets similaires",
     "sector": "Domaine",
     "year": "Année",
-    "status": "Statut"
+    "status": "Statut",
+    "privateRepoLinked": "Dépôt privé : son contenu est accessible sur invitation."
   },
   "experience": {
     "title": "Expériences",
@@ -235,5 +237,10 @@
       "C2": "maîtrise",
       "B2": "avancé"
     }
+  },
+  "passions": {
+    "title": "Mes passions",
+    "intro": "Ce qui m’anime en dehors du travail, et qui nourrit souvent mes projets data : le football, la musique, le cinéma, la technologie et l’envie d’apprendre.",
+    "related": "Projets liés"
   }
 }

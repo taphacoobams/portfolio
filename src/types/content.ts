@@ -14,6 +14,8 @@ export type ProjectCategory =
 
 export type ProjectStatus = 'live' | 'completed' | 'prototype' | 'in-progress' | 'offline';
 
+export type CoverTheme = 'pitch' | 'sound';
+
 export type Provenance = 'personal' | 'client';
 
 export type ArchitectureNode = {
@@ -44,7 +46,8 @@ export type Project = {
   title: string;
   provenance: Provenance;
   categories: ProjectCategory[];
-  status: ProjectStatus;
+  /** Facultatif : sans statut, aucune étiquette n'est affichée. */
+  status?: ProjectStatus;
   year: string;
   sector: L;
   summary: L;
@@ -62,9 +65,11 @@ export type Project = {
   limits?: L;
   image?: string;
   imageAlt?: L;
+  /** Illustration générée quand il n'y a pas de capture : terrain (football) ou onde sonore (musique). */
+  cover?: CoverTheme;
   demo?: string;
   repo?: string;
-  /** Dépôt privé : jamais de lien, une mention. */
+  /** Dépôt privé : sans `repo`, une simple mention ; avec `repo`, le lien est affiché avec la mention « privé ». */
   repoPrivate?: boolean;
   featured?: boolean;
   /** Projet « phare » avec page détaillée complète. */

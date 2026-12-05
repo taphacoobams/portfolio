@@ -76,10 +76,16 @@ export default async function ProjectPage({ params }: Params) {
         <header className="mt-10 grid gap-10 md:grid-cols-12 md:items-end">
           <div className="md:col-span-8">
             <p className={project.provenance === 'personal' ? 'text-signal' : 'text-dim'}>{tp(`provenance.${project.provenance}`)}</p>
-            <h1 className="mt-4 text-[length:var(--step-5)] leading-[0.9]">{project.title}</h1>
+            <h1
+              className={`mt-4 leading-[0.9] ${
+                Math.max(...project.title.split(' ').map((w) => w.length)) > 9 ? 'text-[length:clamp(2.6rem,8vw,7.5rem)]' : 'text-[length:var(--step-5)]'
+              }`}
+            >
+              {project.title}
+            </h1>
             <p className="text-dim mt-6 max-w-2xl text-[length:var(--step-1)] leading-snug">{tr(project.summary, locale)}</p>
           </div>
-          <dl className="grid grid-cols-3 gap-4 text-[0.95rem] md:col-span-4 md:grid-cols-1">
+          <dl className={`grid ${project.status ? 'grid-cols-3' : 'grid-cols-2'} gap-4 text-[0.95rem] md:col-span-4 md:grid-cols-1`}>
             <div>
               <dt className="text-dim text-[length:var(--step--1)]">{t('sector')}</dt>
               <dd>{tr(project.sector, locale)}</dd>
@@ -88,10 +94,12 @@ export default async function ProjectPage({ params }: Params) {
               <dt className="text-dim text-[length:var(--step--1)]">{t('year')}</dt>
               <dd>{project.year}</dd>
             </div>
-            <div>
-              <dt className="text-dim text-[length:var(--step--1)]">{t('status')}</dt>
-              <dd>{tp(`status.${project.status}`)}</dd>
-            </div>
+            {project.status ? (
+              <div>
+                <dt className="text-dim text-[length:var(--step--1)]">{t('status')}</dt>
+                <dd>{tp(`status.${project.status}`)}</dd>
+              </div>
+            ) : null}
           </dl>
         </header>
 
@@ -104,6 +112,7 @@ export default async function ProjectPage({ params }: Params) {
           ) : null}
           {project.repo ? (
             <a href={project.repo} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+              {project.repoPrivate ? <Lock size={15} aria-hidden /> : null}
               {t('openRepo')}
               <ArrowUpRight size={16} aria-hidden />
             </a>
@@ -122,7 +131,7 @@ export default async function ProjectPage({ params }: Params) {
               className="object-cover object-top"
             />
           ) : (
-            <ProjectCover slug={project.slug} title={project.title} className="h-full w-full" />
+            <ProjectCover slug={project.slug} title={project.title} theme={project.cover} className="h-full w-full" />
           )}
         </div>
 
@@ -247,10 +256,18 @@ export default async function ProjectPage({ params }: Params) {
               </div>
               <div>
                 {project.repo ? (
-                  <a href={project.repo} target="_blank" rel="noopener noreferrer" className="link-underline inline-flex items-center gap-2">
-                    {project.repo.replace('https://github.com/', '')}
-                    <ArrowUpRight size={16} aria-hidden />
-                  </a>
+                  <>
+                    <a href={project.repo} target="_blank" rel="noopener noreferrer" className="link-underline inline-flex items-center gap-2">
+                      {project.repo.replace('https://github.com/', '')}
+                      <ArrowUpRight size={16} aria-hidden />
+                    </a>
+                    {project.repoPrivate ? (
+                      <p className="text-dim mt-2 inline-flex items-start gap-2 text-[length:var(--step--1)]">
+                        <Lock size={14} aria-hidden className="mt-1 shrink-0" />
+                        {t('privateRepoLinked')}
+                      </p>
+                    ) : null}
+                  </>
                 ) : project.repoPrivate ? (
                   <p className="text-dim inline-flex items-start gap-2">
                     <Lock size={16} aria-hidden className="mt-1 shrink-0" />

@@ -3,7 +3,8 @@ import en from '../../messages/en.json';
 import fr from '../../messages/fr.json';
 import { contactSchema } from '@/lib/contact-schema';
 import { certifications, experiences, education, profile } from '@/content/profile';
-import { projects } from '@/content/projects';
+import { passions } from '@/content/passions';
+import { getProject, projects } from '@/content/projects';
 
 function keys(obj: unknown, prefix = ''): string[] {
   if (obj && typeof obj === 'object' && !Array.isArray(obj)) return Object.entries(obj).flatMap(([k, v]) => keys(v, prefix ? `${prefix}.${k}` : k));
@@ -31,8 +32,21 @@ describe('contenu', () => {
       expect(p.role.fr && p.role.en, p.slug).toBeTruthy();
     }
   });
-  it('aucun lien GitHub vers un dépôt privé', () => {
-    for (const p of projects) if (p.repoPrivate) expect(p.repo, p.slug).toBeUndefined();
+  it('un lien vers un dépôt privé pointe uniquement vers mon compte GitHub', () => {
+    for (const p of projects) if (p.repoPrivate && p.repo) expect(p.repo, p.slug).toMatch(/^https:\/\/github\.com\/taphacoobams\/[\w.-]+$/);
+  });
+  it('projets football, sport et musique : dépôt réel, aucun statut ni résultat inventé', () => {
+    const expected = ['football-intelligence', 'matchvision', 'scoutai', 'soundpulse', 'musicmatch-ai'];
+    for (const slug of expected) {
+      const p = getProject(slug);
+      expect(p, slug).toBeDefined();
+      expect(p!.repo).toBe(`https://github.com/taphacoobams/${slug}`);
+      expect(p!.repoPrivate).toBe(true);
+      expect(p!.status).toBeUndefined();
+      expect(p!.results ?? []).toHaveLength(0);
+      expect(p!.demo).toBeUndefined();
+      expect(p!.image).toBeUndefined();
+    }
   });
   it('chaque résultat chiffré a une source', () => {
     for (const p of projects) for (const r of p.results ?? []) expect(r.source, p.slug).not.toBe('');
@@ -70,5 +84,18 @@ describe('langues, soft skills, centres d’intérêt, certifications', () => {
       expect(c.date).toMatch(/^\d{4}-\d{2}$/);
       if (c.url) expect(c.url).toMatch(/^https:\/\//);
     }
+  });
+});
+
+describe('passions', () => {
+  it('cinq catégories, textes dans les deux langues', () => {
+    expect(passions.map((p) => p.id)).toEqual(['football', 'music', 'film', 'tech', 'learning']);
+    for (const p of passions) {
+      expect(p.title.fr && p.title.en, p.id).toBeTruthy();
+      for (const i of p.items) expect(i.fr && i.en, p.id).toBeTruthy();
+    }
+  });
+  it('les projets liés existent', () => {
+    for (const p of passions) for (const slug of p.projects ?? []) expect(getProject(slug), slug).toBeDefined();
   });
 });

@@ -26,7 +26,7 @@ test('la racine redirige vers /fr et la page se charge sans erreur', async ({ pa
 });
 
 test('aucun débordement horizontal', async ({ page }) => {
-  for (const path of ['/fr', '/en', '/en/projects', '/fr/projects/burnoutcheck', '/fr/projects/socabeg']) {
+  for (const path of ['/fr', '/en', '/en/projects', '/fr/projects/burnoutcheck', '/fr/projects/socabeg', '/fr/projects/matchvision']) {
     await page.goto(path);
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     expect(overflow, path).toBeLessThanOrEqual(1);
@@ -98,4 +98,30 @@ test('SEO : sitemap, robots, metadata', async ({ request, page }) => {
   await page.goto('/en');
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://taphacoobams.vercel.app/en');
   await expect(page.locator('script[type="application/ld+json"]')).toHaveCount(1);
+});
+
+test('section passions et projets football / musique', async ({ page, isMobile }) => {
+  await page.goto('/fr');
+  if (isMobile) {
+    await page.getByRole('button', { name: 'Menu' }).click();
+    await page.locator('#mobile-menu').getByRole('link', { name: 'Passions' }).click();
+  } else await page.getByRole('navigation').getByRole('link', { name: 'Passions' }).click();
+  await expect(page).toHaveURL(/#passions$/);
+  const section = page.locator('#passions');
+  for (const title of ['Football et sport', 'Musique', 'Films et séries', 'Technologie et innovation', 'Découverte et apprentissage']) {
+    await expect(section.getByRole('heading', { name: title })).toBeVisible();
+  }
+  await page.goto('/fr/projects');
+  for (const [title, repo] of [
+    ['Football Intelligence', 'football-intelligence'],
+    ['MatchVision', 'matchvision'],
+    ['ScoutAI', 'scoutai'],
+    ['SoundPulse', 'soundpulse'],
+    ['MusicMatch AI', 'musicmatch-ai'],
+  ] as const) {
+    const card = page.locator('article').filter({ has: page.getByRole('heading', { name: title, exact: true }) });
+    await expect(card).toBeVisible();
+    await expect(card.getByRole('link', { name: /GitHub/ })).toHaveAttribute('href', `https://github.com/taphacoobams/${repo}`);
+    await expect(card.getByText(/En développement|En cours|En préparation|À venir|Bientôt/)).toHaveCount(0);
+  }
 });

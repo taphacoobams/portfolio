@@ -7,6 +7,7 @@ import { GitHubSection } from '@/components/home/GitHubSection';
 import { Hero } from '@/components/home/Hero';
 import { Intro, introBootScript } from '@/components/home/Intro';
 import { GameSection } from '@/components/home/GameSection';
+import { Passions } from '@/components/home/Passions';
 import { Timeline } from '@/components/home/Timeline';
 import { ProjectGallery } from '@/components/project/ProjectGallery';
 import { Link } from '@/i18n/navigation';
@@ -33,7 +34,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             </h2>
             <p className="text-dim md:col-span-5">{t('intro')}</p>
           </div>
-          <ProjectGallery limit={9} />
+          <ProjectGallery limit={12} />
           <div className="mt-16">
             <Link href="/projects" className="btn btn-ghost">
               {t('seeAll')}
@@ -50,6 +51,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </section>
 
       <Beyond />
+
+      <Passions />
 
       <GitHubSection />
 

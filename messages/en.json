@@ -17,7 +17,8 @@
     "menu": "Menu",
     "close": "Close",
     "language": "Language",
-    "switchTo": "Version française"
+    "switchTo": "Version française",
+    "passions": "Passions"
   },
   "intro": {
     "skip": "Skip intro"
@@ -94,7 +95,7 @@
     },
     "details": "View project",
     "demo": "Demo",
-    "code": "Code",
+    "code": "GitHub",
     "private": "Private repository",
     "seeAll": "All projects",
     "empty": "No project in this category."
@@ -132,7 +133,8 @@
     "related": "Related projects",
     "sector": "Domain",
     "year": "Year",
-    "status": "Status"
+    "status": "Status",
+    "privateRepoLinked": "Private repository: its content is available on invitation."
   },
   "experience": {
     "title": "Experience",
@@ -235,5 +237,10 @@
       "C2": "proficient",
       "B2": "upper intermediate"
     }
+  },
+  "passions": {
+    "title": "My passions",
+    "intro": "What drives me outside work, and often feeds my data projects: football, music, film, technology and a taste for learning.",
+    "related": "Related projects"
   }
 }

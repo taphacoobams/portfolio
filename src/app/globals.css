@@ -349,3 +349,94 @@ input[type='range'] {
     opacity: 0;
   }
 }
+
+/* Passions — cartes et illustrations : mouvements lents, déclenchés au survol ou au focus. */
+.passion-card .panel {
+  transition:
+    transform 420ms var(--ease-out-soft),
+    border-color 420ms var(--ease-out-soft),
+    box-shadow 420ms var(--ease-out-soft);
+}
+.passion-card:hover .panel,
+.passion-card:focus-within .panel {
+  transform: translate3d(0, -4px, 0);
+  border-color: color-mix(in oklab, var(--color-signal) 45%, var(--color-line));
+  box-shadow: 0 18px 50px -24px color-mix(in oklab, var(--color-signal) 40%, transparent);
+}
+.passion-art svg {
+  transition: transform 900ms var(--ease-out-soft);
+}
+.passion-card:hover .passion-art svg {
+  transform: scale(1.04);
+}
+.passion-card:hover .passion-tag {
+  color: var(--color-paper);
+}
+.passion-tag {
+  transition: color 300ms var(--ease-out-soft);
+}
+.passion-spin,
+.passion-eq,
+.passion-float,
+.passion-pulse,
+.passion-slide {
+  animation-play-state: paused;
+}
+.passion-card:hover :is(.passion-spin, .passion-eq, .passion-float, .passion-pulse, .passion-slide),
+.passion-card:focus-within :is(.passion-spin, .passion-eq, .passion-float, .passion-pulse, .passion-slide) {
+  animation-play-state: running;
+}
+.passion-spin {
+  animation: passion-spin 6s linear infinite;
+}
+.passion-eq {
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: passion-eq 1.1s ease-in-out infinite alternate;
+}
+.passion-float {
+  animation: passion-float 2.6s ease-in-out infinite alternate;
+}
+.passion-pulse {
+  animation: passion-pulse 1.8s ease-out infinite;
+}
+.passion-slide {
+  animation: passion-slide 7s linear infinite;
+}
+.passion-draw {
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 1.2s var(--ease-out-soft);
+}
+.passion-card:hover .passion-draw {
+  stroke-dashoffset: -52;
+}
+@keyframes passion-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes passion-eq {
+  to {
+    transform: scaleY(0.45);
+  }
+}
+@keyframes passion-float {
+  to {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+@keyframes passion-pulse {
+  from {
+    transform: scale(0.8);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+@keyframes passion-slide {
+  to {
+    transform: translate3d(-98px, 0, 0);
+  }
+}
