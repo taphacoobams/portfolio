@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import en from '../../messages/en.json';
 import fr from '../../messages/fr.json';
 import { contactSchema } from '@/lib/contact-schema';
-import { experiences, education } from '@/content/profile';
+import { certifications, experiences, education, profile } from '@/content/profile';
 import { projects } from '@/content/projects';
 
 function keys(obj: unknown, prefix = ''): string[] {
@@ -50,4 +50,25 @@ describe('formulaire de contact', () => {
   it('refuse un email invalide', () => expect(contactSchema.safeParse({ ...base, email: 'nope' }).success).toBe(false));
   it('refuse un message trop court', () => expect(contactSchema.safeParse({ ...base, message: 'court' }).success).toBe(false));
   it('refuse le champ piège rempli', () => expect(contactSchema.safeParse({ ...base, website: 'http://spam' }).success).toBe(false));
+});
+
+describe('langues, soft skills, centres d’intérêt, certifications', () => {
+  it('reprend exactement le CV', () => {
+    expect(profile.languages.map((l) => `${l.name.fr} ${l.level}`)).toEqual(['Français C2', 'Anglais B2']);
+    expect(profile.softSkills.map((s) => s.fr)).toEqual(['Curiosité', 'Esprit d’équipe', 'Autonomie']);
+    expect(profile.interests).toHaveLength(5);
+  });
+  it('chaque niveau de langue a un libellé traduit', () => {
+    for (const l of profile.languages) {
+      expect((fr.beyond.levels as Record<string, string>)[l.level]).toBeTruthy();
+      expect((en.beyond.levels as Record<string, string>)[l.level]).toBeTruthy();
+    }
+  });
+  it('les certifications sont complètes et datées', () => {
+    for (const c of certifications) {
+      expect(c.name && c.issuer).toBeTruthy();
+      expect(c.date).toMatch(/^\d{4}-\d{2}$/);
+      if (c.url) expect(c.url).toMatch(/^https:\/\//);
+    }
+  });
 });

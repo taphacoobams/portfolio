@@ -64,9 +64,6 @@
         "text": "Interfaces, backends et déploiement, parce qu’un modèle n’a de valeur qu’une fois utilisé."
       }
     ],
-    "languages": "Langues",
-    "softSkills": "Qualités",
-    "interests": "Centres d’intérêt",
     "skills": "Compétences"
   },
   "projects": {
@@ -145,7 +142,9 @@
     "title": "Formation",
     "school": "École",
     "degree": "Diplôme",
-    "period": "Période"
+    "period": "Période",
+    "certifications": "Certifications",
+    "verify": "Vérifier"
   },
   "github": {
     "title": "Activité GitHub",
@@ -225,5 +224,16 @@
     "resume": "Reprendre",
     "start": "Commencer",
     "score": "Score"
+  },
+  "beyond": {
+    "title": "Au-delà du code",
+    "intro": "Les langues que je parle, ma façon de travailler et ce qui m’occupe en dehors des projets, tels qu’indiqués dans mon CV.",
+    "languages": "Langues",
+    "softSkills": "Soft skills",
+    "interests": "Centres d’intérêt",
+    "levels": {
+      "C2": "maîtrise",
+      "B2": "avancé"
+    }
   }
 }

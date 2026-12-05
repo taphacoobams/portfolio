@@ -4,7 +4,7 @@ import { motion, useReducedMotion, useScroll, useTransform, type MotionValue } f
 import { useLocale, useTranslations } from 'next-intl';
 import { useRef } from 'react';
 import { Reveal } from '@/components/ui/Reveal';
-import { cvSkills, profile, skillLabel } from '@/content/profile';
+import { cvSkills, skillLabel } from '@/content/profile';
 import { tr } from '@/lib/utils';
 
 function Word({ word, progress, range, still }: { word: string; progress: MotionValue<number>; range: [number, number]; still: boolean }) {
@@ -67,28 +67,6 @@ export function About() {
           </dl>
         </div>
 
-        <dl className="mt-16 grid gap-8 text-[0.95rem] sm:grid-cols-2 md:grid-cols-12">
-          <div className="md:col-span-3">
-            <dt className="text-dim mb-2">{t('languages')}</dt>
-            {profile.languages.map((l) => (
-              <dd key={l.level}>
-                {tr(l.name, locale)} <span className="text-dim">{l.level}</span>
-              </dd>
-            ))}
-          </div>
-          <div className="md:col-span-3">
-            <dt className="text-dim mb-2">{t('softSkills')}</dt>
-            {profile.softSkills.map((s) => (
-              <dd key={s.fr}>{tr(s, locale)}</dd>
-            ))}
-          </div>
-          <div className="sm:col-span-2 md:col-span-6">
-            <dt className="text-dim mb-2">{t('interests')}</dt>
-            {profile.interests.map((s) => (
-              <dd key={s.fr}>{tr(s, locale)}</dd>
-            ))}
-          </div>
-        </dl>
       </div>
     </section>
   );

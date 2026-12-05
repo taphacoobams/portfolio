@@ -92,6 +92,15 @@ export type Education = {
   period: L;
 };
 
+export type Certification = {
+  name: string;
+  issuer: string;
+  /** Mois d'obtention, format AAAA-MM. */
+  date: string;
+  /** Lien de vérification public (Credly, Coursera, éditeur…). */
+  url?: string;
+};
+
 export type Domain = {
   id: string;
   title: string;

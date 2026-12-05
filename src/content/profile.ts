@@ -1,4 +1,4 @@
-import type { Education, Experience, L } from '@/types/content';
+import type { Certification, Education, Experience, L } from '@/types/content';
 
 export const profile = {
   name: 'Moustapha Sambe',
@@ -128,6 +128,13 @@ export const education: Education[] = [
     period: { fr: 'Octobre 2020 – Septembre 2023', en: 'October 2020 – September 2023' },
   },
 ];
+
+/**
+ * Certifications obtenues. Le CV n'en mentionne aucune : la liste reste vide tant que
+ * le propriétaire n'en a pas fourni (nom exact, organisme, date, lien de vérification).
+ * La section ne s'affiche que si la liste contient au moins une entrée.
+ */
+export const certifications: Certification[] = [];
 
 /** Compétences listées dans le CV, regroupées comme dans le CV. */
 export const cvSkills: { label: L; items: string[] }[] = [

@@ -64,9 +64,6 @@
         "text": "Interfaces, backends and deployment, because a model only matters once it is used."
       }
     ],
-    "languages": "Languages",
-    "softSkills": "Strengths",
-    "interests": "Interests",
     "skills": "Skills"
   },
   "projects": {
@@ -145,7 +142,9 @@
     "title": "Education",
     "school": "School",
     "degree": "Degree",
-    "period": "Period"
+    "period": "Period",
+    "certifications": "Certifications",
+    "verify": "Verify"
   },
   "github": {
     "title": "GitHub activity",
@@ -225,5 +224,16 @@
     "resume": "Resume",
     "start": "Start",
     "score": "Score"
+  },
+  "beyond": {
+    "title": "Beyond the code",
+    "intro": "The languages I speak, how I work and what keeps me busy outside projects, as listed in my CV.",
+    "languages": "Languages",
+    "softSkills": "Soft skills",
+    "interests": "Interests",
+    "levels": {
+      "C2": "proficient",
+      "B2": "upper intermediate"
+    }
   }
 }

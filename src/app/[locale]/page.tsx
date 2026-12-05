@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { About } from '@/components/home/About';
+import { Beyond } from '@/components/home/Beyond';
 import { Contact } from '@/components/home/Contact';
 import { Education } from '@/components/home/Education';
 import { GitHubSection } from '@/components/home/GitHubSection';
@@ -47,6 +48,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <Education />
         </div>
       </section>
+
+      <Beyond />
 
       <GitHubSection />
 
